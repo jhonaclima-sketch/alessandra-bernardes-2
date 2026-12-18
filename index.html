@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Alessandra Bernardes — Psicologia</title>
+<meta name="description" content="Um lugar seguro para voltar a si mesma. Psicoterapia presencial em Ponta Grossa e online, com escuta, técnica e presença sem pressa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a class="logo" href="#inicio"><b>Alessandra Bernardes</b><span>Psicologia</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#sentir">Sentir</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como">Como funciona</a>
+      <a href="#perguntas">Perguntas</a>
+      <a class="btn" href="#agendar">Agendar conversa</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <p class="eyebrow">Psicoterapia · Ponta Grossa e online</p>
+      <h1>Um lugar seguro para <em>voltar a si mesma.</em></h1>
+      <p>Você não precisa chegar com as palavras certas, nem com a história organizada. Aqui, a escuta vem primeiro — no seu ritmo, sem pressa e sem julgamento.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#agendar">Agendar uma conversa →</a>
+        <a class="btn ghost" href="#como">Como funciona</a>
+      </div>
+      <div class="hero-meta">
+        <span><b>Presencial</b> em Ponta Grossa, PR</span>
+        <span><b>Online</b> para todo o Brasil</span>
+        <span>Sessões de <b>50 minutos</b></span>
+      </div>
+    </div>
+    <div class="hero-photo reveal in">
+      <img class="main" src="alessandra.webp" alt="Alessandra Bernardes sorrindo, sentada em seu consultório com luz natural">
+      <img class="small" src="xicara.webp" alt="Mãos segurando uma xícara quente de chá">
+      <div class="hero-badge"><b>Primeira conversa</b>sem compromisso, para você sentir o espaço</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
+
+<!-- FRASES -->
+<section id="sentir">
+  <div class="wrap frases-grid">
+    <div class="reveal">
+      <p class="eyebrow">Talvez você se reconheça</p>
+      <h2>Talvez você não precise dar conta de <em>tudo sozinha.</em></h2>
+      <p class="lead" style="margin-bottom:32px">Toque nas frases que parecem falar de você. Não é um teste — é só um jeito de começar a nomear o que pesa.</p>
+      <div class="chips" id="chips"></div>
+    </div>
+    <aside class="resposta reveal" aria-live="polite">
+      <p class="count" id="respCount">Nenhuma frase marcada</p>
+      <p class="serif" id="respTitle">“Estou aqui para escutar.”</p>
+      <p id="respText">Marque uma ou mais frases ao lado e eu te mostro, com calma, por onde a terapia pode começar a cuidar disso.</p>
+      <button class="btn clay" id="respCta" type="button">Quero conversar sobre isso</button>
+    </aside>
+  </div>
+</section>
+
+<!-- QUOTE PARALLAX -->
+<section class="quote">
+  <img src="consultorio.webp" alt="" id="quoteImg">
+  <div class="wrap reveal">
+    <blockquote>“Entre o que aconteceu e o que ainda pode acontecer, existe um espaço.”</blockquote>
+    <p>É nesse espaço — entre a dor e a possibilidade — que a terapia acontece. Um lugar para respirar, entender e, aos poucos, se reencontrar.</p>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Serviços</p>
+      <h2>Formas de cuidado, <em>para cada momento.</em></h2>
+      <p class="lead">Três caminhos de atendimento, todos com sigilo absoluto e o mesmo compromisso: escuta com técnica, presença sem pressa.</p>
+    </div>
+    <div class="serv" id="servGrid"></div>
+
+    <div class="areas reveal">
+      <h3>Áreas de atendimento</h3>
+      <p class="lead" style="margin:0 auto 24px">Toque em um tema para já deixar registrado no seu agendamento.</p>
+      <div class="area-chips" id="areaChips"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <figure class="sobre-photo reveal">
+      <img src="diario.jpg" alt="Mulher escrevendo em um diário junto à janela, em luz suave da manhã">
+      <figcaption>Um tempo para se escutar, sem pressa</figcaption>
+    </figure>
+    <div class="reveal">
+      <p class="eyebrow">Sobre mim</p>
+      <h2>Escuta com técnica. <em>Presença sem pressa.</em></h2>
+      <p class="lead" style="margin-bottom:16px">Sou Alessandra Bernardes, psicóloga. Acredito que ninguém se cura sendo apressado — por isso meu trabalho é criar um espaço onde você possa dizer, inclusive, aquilo que ainda não sabe dizer.</p>
+      <p class="lead">Minha prática une formação sólida e uma escuta profundamente humana: técnica para compreender os padrões que se repetem, e delicadeza para respeitar o tempo de cada história.</p>
+      <div class="cred">
+        <div><b>Formação em Psicologia</b><span>Graduação e registro ativo no CRP</span></div>
+        <div><b>Especialização clínica</b><span>Formação continuada em psicoterapia</span></div>
+        <div><b>Atendimento humanizado</b><span>Adultos, presencial e online</span></div>
+        <div><b>Sigilo absoluto</b><span>Conforme o Código de Ética do Psicólogo</span></div>
+      </div>
+      <div class="stats">
+        <div><b data-count="10">10</b><span>anos de escuta clínica</span></div>
+        <div><b data-count="400">400+</b><span>pessoas acompanhadas</span></div>
+        <div><b data-count="50">50</b><span>minutos por sessão</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Começar pode ser <em>mais simples</em> do que parece.</h2>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><div class="n">1</div><h3>Primeiro contato</h3><p>Você chama no WhatsApp, conta em poucas palavras o que procura e tiramos as dúvidas iniciais, sem compromisso.</p></article>
+      <article class="step reveal"><div class="n">2</div><h3>Conversa inicial</h3><p>Um primeiro encontro para nos conhecermos: você sente o espaço, eu escuto sua história e entendemos juntas o caminho.</p></article>
+      <article class="step reveal"><div class="n">3</div><h3>Sessões semanais</h3><p>Encontros de 50 minutos, presenciais ou online, em dia e horário combinados — um compromisso gentil com você.</p></article>
+      <article class="step reveal"><div class="n">4</div><h3>No seu ritmo</h3><p>Sem roteiro engessado: o processo avança conforme você se sente pronta, com revisões periódicas do caminho.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- MODALIDADES -->
+<section class="modos">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow" style="color:#d9c3a5">Modalidades</p>
+      <h2>Perto ou de longe, <em>o cuidado é o mesmo.</em></h2>
+      <p class="lead">Escolha o formato que cabe na sua vida agora. Você pode alternar quando precisar.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button type="button" class="on" data-tab="presencial">Presencial · Ponta Grossa</button>
+      <button type="button" data-tab="online">Online · todo o Brasil</button>
+    </div>
+    <div class="modo-panel on" id="panel-presencial">
+      <img src="sala.jpg" alt="Sala de atendimento clara e acolhedora, com duas poltronas e plantas">
+      <div>
+        <h3>Um espaço pensado para respirar</h3>
+        <p>Consultório silencioso e luminoso no centro de Ponta Grossa, com poltronas confortáveis, chá e o tempo desacelerado que a conversa pede.</p>
+        <ul>
+          <li>Endereço enviado na confirmação do agendamento</li>
+          <li>Horários de segunda a sexta, manhã e tarde</li>
+          <li>Chegue como estiver — sem formalidades</li>
+        </ul>
+        <button class="btn clay" type="button" data-modo="Presencial">Agendar presencial</button>
+      </div>
+    </div>
+    <div class="modo-panel" id="panel-online">
+      <img src="online.jpg" alt="Mulher em videochamada de terapia pelo notebook, em casa">
+      <div>
+        <h3>Da sua casa, com a mesma presença</h3>
+        <p>Sessões por videochamada em plataforma segura. Você só precisa de um cantinho privado, fones de ouvido e uma xícara de algo quente.</p>
+        <ul>
+          <li>Link da sessão enviado minutos antes</li>
+          <li>Para todo o Brasil, sem deslocamento</li>
+          <li>Mesma duração e mesmo sigilo do presencial</li>
+        </ul>
+        <button class="btn clay" type="button" data-modo="Online">Agendar online</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESPIRAÇÃO -->
+<section>
+  <div class="wrap breath-grid">
+    <div class="reveal">
+      <p class="eyebrow">Uma pausa, agora</p>
+      <h2>Respire comigo, <em>por um minuto.</em></h2>
+      <p class="lead">Quando a mente não desacelera, o corpo pode ajudar. Acompanhe o círculo: inspire enquanto ele cresce, segure, e solte o ar devagar enquanto ele diminui.</p>
+      <div class="breath-controls">
+        <button class="btn" type="button" id="breathBtn">Começar a respirar</button>
+        <button class="btn ghost" type="button" id="breathStop" hidden>Parar</button>
+      </div>
+      <p class="lead" id="breathInfo" style="margin-top:18px;font-size:.95rem">Ritmo 4 · 4 · 6 — inspirar, segurar, soltar.</p>
+    </div>
+    <div class="breath-stage reveal">
+      <div class="circle" id="circle"><span id="circleText">quando estiver pronta</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo">
+  <div class="wrap reveal">
+    <p class="eyebrow">Quem já esteve aqui</p>
+    <h2>Palavras de quem <em>voltou a si.</em></h2>
+    <div class="depo-box">
+      <blockquote id="depoText"></blockquote>
+      <p class="who" id="depoWho"></p>
+      <div class="dots" id="depoDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="perguntas">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <p class="eyebrow">Perguntas frequentes</p>
+      <h2>Dúvidas de quem <em>está começando.</em></h2>
+    </div>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<!-- AGENDAR -->
+<section class="agendar" id="agendar">
+  <div class="wrap ag-grid">
+    <div class="reveal">
+      <p class="eyebrow">Primeiro passo</p>
+      <h2>Você não precisa ter todas as palavras <em>para começar.</em></h2>
+      <p class="lead" style="margin-bottom:28px">Preencha ao lado e a mensagem chega pronta no meu WhatsApp. Eu respondo pessoalmente, em horário comercial, para combinarmos o melhor momento.</p>
+      <img class="ag-photo" src="consultorio.webp" alt="Consultório de psicologia minimalista, com duas poltronas e luz natural">
+      <div class="crise">
+        <b>Se você estiver em crise agora:</b> ligue para o <b>CVV — 188</b> (gratuito, 24h, sigiloso) ou procure o pronto atendimento mais próximo. Você não está sozinha.
+      </div>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <h3>Agendar uma conversa</h3>
+      <p>Leva menos de um minuto. Sem compromisso.</p>
+      <div class="field" id="f-nome">
+        <label for="nome">Seu nome</label>
+        <input id="nome" type="text" placeholder="Como posso te chamar?" autocomplete="name">
+        <span class="msg">Me conta seu nome, por favor.</span>
+      </div>
+      <div class="two">
+        <div class="field" id="f-tel">
+          <label for="tel">Seu WhatsApp</label>
+          <input id="tel" type="tel" placeholder="(42) 99999-9999" autocomplete="tel">
+          <span class="msg">Confira o número, por favor.</span>
+        </div>
+        <div class="field">
+          <label for="servico">O que você procura?</label>
+          <select id="servico">
+            <option>Psicoterapia individual</option>
+            <option>Acolhimento em momento de crise</option>
+            <option>Transições de vida e carreira</option>
+            <option>Ainda não sei — quero conversar</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label>Como prefere ser atendida?</label>
+        <div class="pills" id="modoPills">
+          <button type="button" class="on" data-v="Presencial">Presencial</button>
+          <button type="button" data-v="Online">Online</button>
+          <button type="button" data-v="Tanto faz">Tanto faz</button>
+        </div>
+      </div>
+      <div class="two">
+        <div class="field">
+          <label for="dia">Melhor dia</label>
+          <select id="dia">
+            <option>Segunda a sexta — manhã</option>
+            <option>Segunda a sexta — tarde</option>
+            <option>Segunda a sexta — noite</option>
+            <option>Sábado — manhã</option>
+            <option>Flexível</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="tema">Tema que mais pesa hoje</label>
+          <input id="tema" type="text" placeholder="Ex.: ansiedade, luto, relações…">
+        </div>
+      </div>
+      <div class="field">
+        <label for="mensagem">Quer me contar algo antes? <span style="color:var(--muted);font-weight:300">(opcional)</span></label>
+        <textarea id="mensagem" placeholder="Escreva do seu jeito, sem se preocupar com as palavras certas…"></textarea>
+      </div>
+      <div class="form-actions">
+        <button class="btn clay" type="submit">Enviar pelo WhatsApp →</button>
+        <button class="btn ghost" type="button" id="copyBtn">Copiar resumo</button>
+      </div>
+      <p style="color:var(--muted);font-size:.88rem;margin-top:16px">Suas informações vão direto para o meu WhatsApp e ficam sob sigilo profissional.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div style="max-width:340px">
+        <b>Alessandra Bernardes</b>
+        <p>Psicologia com escuta, técnica e presença sem pressa. Presencial em Ponta Grossa, PR, e online para todo o Brasil.</p>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <a href="#sentir">Sentir</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#perguntas">Perguntas</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="https://wa.me/5542999999999" target="_blank" rel="noopener">WhatsApp (42) 99999-9999</a>
+        <a href="mailto:contato@alessandrabernardes.psi.br">contato@alessandrabernardes.psi.br</a>
+        <a href="#agendar">Agendar conversa</a>
+      </div>
+      <div>
+        <h4>Horários</h4>
+        <a>Segunda a sexta · 8h às 19h</a>
+        <a>Sábado · 8h às 12h</a>
+        <a>CRP 08/00000</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Alessandra Bernardes Psicologia. Todos os direitos reservados.</span>
+      <span>Em crise, ligue CVV 188 — gratuito e sigiloso.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5542999999999?text=Ol%C3%A1%2C%20Alessandra!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.5 0-2.9-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3c-.9-1.3-1.3-2.8-1.3-4.4C7.7 11.4 11.4 7.7 16 7.7s8.3 3.7 8.3 8.3-3.7 8.8-8.3 8.8zm4.6-6.2c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-2.3-1.1-3.8-2.5-4.8-4.3-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 4 1.1 2.3 2.6 4 4.7 5.2 1.8 1 2.5 1.1 3.4.9.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
